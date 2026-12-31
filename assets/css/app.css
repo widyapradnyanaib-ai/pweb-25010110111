@@ -1,0 +1,36 @@
+/* Font lokal dari assets/font */
+@font-face {
+    font-family: "Source Sans 3";
+    font-weight: 400;
+    src: url("../font/source-sans-3-400.woff2") format("woff2");
+}
+@font-face {
+    font-family: "Source Sans 3";
+    font-weight: 600;
+    src: url("../font/source-sans-3-600.woff2") format("woff2");
+}
+@font-face {
+    font-family: "Source Sans 3";
+    font-weight: 700;
+    src: url("../font/source-sans-3-700.woff2") format("woff2");
+}
+
+/* Foto profil: bulat dan tidak gepeng */
+.foto-besar,
+.foto-kecil {
+    border-radius: 50%;
+    object-fit: cover;
+}
+.foto-besar { width: 180px; height: 180px; }
+.foto-kecil { width: 40px; height: 40px; }
+
+/* Jendela potong foto */
+.crop-area { height: 340px; }
+.crop-area img { display: block; max-width: 100%; }
+.crop-preview {
+    width: 140px;
+    height: 140px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 50%;
+}

@@ -1,0 +1,4 @@
+# Folder ini hanya untuk gambar. File program tidak boleh dijalankan.
+<FilesMatch "(?i)\.(php|phtml|phar)$">
+    Require all denied
+</FilesMatch>
