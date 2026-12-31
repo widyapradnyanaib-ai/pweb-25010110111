@@ -41,6 +41,11 @@
             <ul class="nav sidebar-menu flex-column"></ul>
         </div>
 
+        <div class="ms-auto d-flex align-items-center gap-2">
+            <span><?= html_escape($this->session->userdata('user_name')) ?></span>
+            <a href="<?= site_url('auth/logout') ?>" class="btn btn-sm btn-outline-danger">Logout</a>
+        </div>
+
     </aside>
 
     <main class="app-main">
