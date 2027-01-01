@@ -34,11 +34,12 @@
            data-bs-theme="dark">
 
         <div class="sidebar-brand">
-            <span class="brand-text">Toko Penjualan Buku</span>
+            <span class="brand-text">Toko Buku</span>
         </div>
 
         <div class="sidebar-wrapper">
             <ul class="nav sidebar-menu flex-column"></ul>
+            <li class="nav-item"><a class="nav-link" href="<?= site_url('kategori') ?>"><i class="nav-icon bi bi-tags"></i><p>Kategori</p></a></li>
         </div>
 
         <div class="ms-auto d-flex align-items-center gap-2">

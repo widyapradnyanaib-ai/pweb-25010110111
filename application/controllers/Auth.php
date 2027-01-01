@@ -9,7 +9,9 @@ class Auth extends CI_Controller
 
     public function index()
     {
-        if ($this->session->userdata('user_id')) redirect('kategori');
+        if ($this->session->userdata('user_id')) {
+            redirect('kategori');
+        }
 
         val_message_id();
         $this->form_validation->set_rules('email', 'Email', 'required');

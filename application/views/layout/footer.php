@@ -32,6 +32,23 @@
     <?php endif; ?>
 <?php endforeach; ?>
 
+<script>
+$('.datatable').DataTable();
+$(document).on('submit', '.form-hapus', function (e) {
+    e.preventDefault();
+    const form = this;
+    Swal.fire({icon: 'warning', title: 'Hapus data ini?', showCancelButton: true,
+               confirmButtonText: 'Hapus', cancelButtonText: 'Batal'})
+        .then(r => { if (r.isConfirmed) form.submit(); });
+});
+$('#form-kategori').validate({
+    rules: { kategori_name: {required: true, minlength: 3, maxlength: 50},
+             kategori_keterangan: {maxlength: 255} },
+    messages: { kategori_name: {required: 'Nama wajib diisi.', minlength: 'Nama minimal 3 karakter.', maxlength: 'Nama maksimal 50 karakter.'},
+                kategori_keterangan: {maxlength: 'Keterangan maksimal 255 karakter.'} },
+    errorClass: 'text-danger d-block'
+});
+</script>
 </body>
 </html>
 
