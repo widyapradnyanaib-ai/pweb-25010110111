@@ -49,6 +49,8 @@ $('#form-kategori').validate({
     errorClass: 'text-danger d-block'
 });
 </script>
+
+<script src="<?= base_url('assets/js/produk.js') ?>"></script>
 </body>
 </html>
 
